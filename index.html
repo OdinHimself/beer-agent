@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5" />
+  <meta name="theme-color" content="#1a1410" />
+  <meta name="description" content="A home brewer's companion for everything that happens after the boil — fermentation schedules, pressure fermentation, dry hopping, cold crash, and force carbonation calculations." />
+  <title>Beer Brewer's Companion</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand">
+        <span class="brand-mark" aria-hidden="true">🍺</span>
+        <span class="brand-text">
+          <span class="brand-title">Brewer's Companion</span>
+          <span class="brand-sub">post-brew planner</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#/" data-route="home">Plan</a>
+        <a href="#/carbonation" data-route="carbonation">Carbonation</a>
+        <a href="#/pressure" data-route="pressure">Pressure ferm.</a>
+        <a href="#/reference" data-route="reference">Reference</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <!-- Views are rendered here by js/app.js -->
+    <p class="loading">Loading…</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>
+        Data compiled from BJCP 2021, Fermentis/Lallemand spec sheets, Brulosophy, MoreBeer, John Palmer's "How to Brew", Scott Janish, and Milk the Funk wiki.
+        Numbers are starting points — your yeast, water, and equipment will move the needle. Always trust your hydrometer.
+      </small>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
