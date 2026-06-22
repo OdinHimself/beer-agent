@@ -219,6 +219,20 @@ export const yeasts = {
     sourceUrl:
       "https://www.lallemandbrewing.com/en/united-states/products/lalbrew-nottingham/",
   },
+  "m15-empire": {
+    id: "m15-empire",
+    name: "Mangrove Jack's M15 Empire Ale",
+    vendor: "Mangrove Jack's",
+    type: "ale",
+    tempC: [18, 22],
+    idealTempC: [18, 20],
+    attenuation: [70, 75],
+    pressureTolerant: false,
+    diastaticus: false,
+    notes:
+      "English-style ale yeast: rich dark-fruit esters, high flocculation, leaves body (low-med attenuation). Pressure tolerance undocumented — pressure will likely mute the fruity ester character it's prized for, so keep PSI low if you want those esters.",
+    sourceUrl: "https://mangrovejacks.com/products/m15-empire-ale-yeast-10-g",
+  },
   "wyeast-2565-kolsch": {
     id: "wyeast-2565-kolsch",
     name: "Wyeast 2565 Kölsch",
